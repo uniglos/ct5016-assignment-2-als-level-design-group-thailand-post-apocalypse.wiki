@@ -1,0 +1,11 @@
+<img width="757" height="293" alt="image" src="https://github.com/user-attachments/assets/452eb450-c2a2-4f7e-948b-433430a41159" />
+
+This is incredible feedback as it means that my decisions in making the second half harder and making a fairly challenging boss fight has made more people happy with the difficulty of the level, even making some of the people who said it was too hard change their mind. I think that for the submission, i will not change the encounters much at all and just add in some quality of life to make the player's experience better and help them understand what they're doing.
+
+<img width="745" height="287" alt="image" src="https://github.com/user-attachments/assets/11cc5615-90e8-40be-b627-0dac9808a6e6" />
+
+This speaks for itself, very few people were getting lost, so I think that the overall layout of the level should remain the same for the final version.
+
+<img width="747" height="290" alt="image" src="https://github.com/user-attachments/assets/334b87e4-082c-4846-a6e8-f1431af29f58" />
+
+This is the most damning piece of feedback that I received in playtest 2 because it highlights a problem with the design philosophy I have been working with, that being, make the game hard because it's supposed to challenge the player in many different ways. The idea that a player completes as much as possible and then dies and uses the knowledge of their previous attempt to get through the level faster or without getting hit as much works, up to a point. Now that the ending is harder, the overall difficulty is good, however, the frustration that the player feels has also now increased as getting past the difficult platforming section and door opening room just to then get blocked in and die in the next room means that both of those hard rooms now need to be done again. This seems to be the thoughts of the players as well as they are saying that it has a good difficulty but that they wouldn't want to play it again without changes. So I think that there will need to be a shortcut added somewhere in the level after the platforming room to make it so that once they clear the room, they never have to do it again.
