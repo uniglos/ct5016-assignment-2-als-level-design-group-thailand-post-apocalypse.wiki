@@ -30,7 +30,9 @@ I decided to lean further into my levels stylization. After the second playtest 
 
 <img width="579" height="293" alt="image" src="https://github.com/user-attachments/assets/ba37904e-e867-4aac-b9f7-6e3be833ff9f" />
 
+The colours for the builds were inspired by the Wat Rong Suea Ten temple how ever I went with an ascent colour of red because I felt it worked better than gold at this level of detail. 
+
 <img width="1123" height="595" alt="image" src="https://github.com/user-attachments/assets/51c9d5ec-d904-44f7-a506-81e33da89ecd" />
 
-The colours for the builds were inspired by the Wat Rong Suea Ten temple how ever I went with an acent colour of 
+
 
