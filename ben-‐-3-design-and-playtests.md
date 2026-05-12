@@ -10,4 +10,7 @@ I wanted the level to feel surreal and other worldly so I cranked the scale up o
 
 <img width="1148" height="399" alt="image" src="https://github.com/user-attachments/assets/575972eb-96d3-4a60-bddb-1cdc807922f4" />
 
+The feedback that I got was that the level was too easy and too open. To address this I scaled down the map size by seventy-five percent so that the ai would have ab easier rime of aggroing.
+
+<img width="606" height="288" alt="image" src="https://github.com/user-attachments/assets/ea4ef239-da85-4786-9708-839988f9ff0d" />
 
