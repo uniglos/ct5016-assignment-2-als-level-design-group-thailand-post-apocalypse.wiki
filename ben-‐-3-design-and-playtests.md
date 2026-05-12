@@ -21,3 +21,9 @@ The feedback that I got was that the level was too easy and too open. To address
 <img width="466" height="29" alt="image" src="https://github.com/user-attachments/assets/e8eff42a-4ed8-4120-bb2a-c92cc5d8c119" />
 
 <img width="689" height="56" alt="image" src="https://github.com/user-attachments/assets/0f870df6-0be6-4cc4-a63a-5976011748f9" />
+
+This is the layout as the level currently stands. I changed the scale and put barriers in place stop players falling off the edge of the map. The navmesh and the ability for the play to respawn and load into the next level were also added to.
+
+<img width="866" height="548" alt="image" src="https://github.com/user-attachments/assets/0ffa3b6d-acbf-4cf5-8bc4-59dce7b6528c" />
+
+
