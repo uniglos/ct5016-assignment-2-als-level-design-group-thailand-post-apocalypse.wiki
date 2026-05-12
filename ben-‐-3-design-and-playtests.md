@@ -26,4 +26,5 @@ This is the layout as the level currently stands. I changed the scale and put ba
 
 <img width="866" height="548" alt="image" src="https://github.com/user-attachments/assets/0ffa3b6d-acbf-4cf5-8bc4-59dce7b6528c" />
 
+<img width="579" height="293" alt="image" src="https://github.com/user-attachments/assets/ba37904e-e867-4aac-b9f7-6e3be833ff9f" />
 
