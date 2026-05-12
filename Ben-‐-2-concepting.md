@@ -11,3 +11,5 @@ I also created this layout for my level at least in part inspired by the undead 
 
 <img width="1728" height="980" alt="image" src="https://github.com/user-attachments/assets/50bd803e-37fd-4718-abea-a9caeb11c108" />
 <img width="1080" height="1920" alt="level block out" src="https://github.com/user-attachments/assets/c29d8624-fdfa-4978-a9c0-978e94d04970" />
+
+The start of the level is at the bottom and the end is the top. The idea for the level is that the player has to make their way down through a village on the side of a hill towards the temple. At the start of the level the player will be able to see the temple acting as a landmark to help orient them and give them a sense of direction. The real world inspiration is the Wat Rong Khun temple. This one was chosen because of it's striking imagery and the bridge it has leading up to the temple with all the hands reaching out from below it. I tried to reflect this in the court yard and pond at the end of the level,
