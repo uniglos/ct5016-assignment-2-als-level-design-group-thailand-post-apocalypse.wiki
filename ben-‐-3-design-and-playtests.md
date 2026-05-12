@@ -14,3 +14,10 @@ The feedback that I got was that the level was too easy and too open. To address
 
 <img width="606" height="288" alt="image" src="https://github.com/user-attachments/assets/ea4ef239-da85-4786-9708-839988f9ff0d" />
 
+<img width="90" height="51" alt="image" src="https://github.com/user-attachments/assets/23b8ce94-471c-4ddb-a98e-a166f2624193" />
+
+<img width="99" height="33" alt="image" src="https://github.com/user-attachments/assets/f356ef60-b32c-474e-be22-3d0b451ebfd8" />
+
+<img width="466" height="29" alt="image" src="https://github.com/user-attachments/assets/e8eff42a-4ed8-4120-bb2a-c92cc5d8c119" />
+
+<img width="689" height="56" alt="image" src="https://github.com/user-attachments/assets/0f870df6-0be6-4cc4-a63a-5976011748f9" />
