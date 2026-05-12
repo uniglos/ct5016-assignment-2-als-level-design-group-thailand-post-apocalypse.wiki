@@ -6,3 +6,8 @@ Three different moodboards all based off of on specific temple:
 <img width="1024" height="1108" alt="level mood board 2" src="https://github.com/user-attachments/assets/8aef1559-a050-470b-8eed-e7b9a57011c0" />
 
 <img width="848" height="1108" alt="level mood board" src="https://github.com/user-attachments/assets/31ebae73-a3b4-422a-8432-66b3418add9d" />
+
+I also created this layout for my level at least in part inspired by the undead burg from dark souls one.
+
+<img width="1728" height="980" alt="image" src="https://github.com/user-attachments/assets/50bd803e-37fd-4718-abea-a9caeb11c108" />
+<img width="1080" height="1920" alt="level block out" src="https://github.com/user-attachments/assets/c29d8624-fdfa-4978-a9c0-978e94d04970" />
