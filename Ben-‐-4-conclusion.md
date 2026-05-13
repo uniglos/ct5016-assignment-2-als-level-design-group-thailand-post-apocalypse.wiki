@@ -1,3 +1,3 @@
-A drawback of having the lake under the level is that it really highlight that the level is just a floating island in the sky. This makes it feel unconnected to the world and breaks immersion.
+In conclusion as a team we should of coordinated our maps together a bit more.  A drawback of having the lake under the level is that it really highlight that the level is just a floating island in the sky. This makes it feel unconnected to the world and breaks immersion. I tried to add a mountain rang and a sink hole to make everything more connected but then you could see part of it flouting in the sky. I decided that was worse than how the level was before so I removed it.
 
 <img width="2004" height="755" alt="image" src="https://github.com/user-attachments/assets/c6b8bb1c-6b2c-4b35-83d1-b5713d28e74c" />
