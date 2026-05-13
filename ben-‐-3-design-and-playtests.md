@@ -35,3 +35,6 @@ The colours for the builds were inspired by the Wat Rong Suea Ten temple how eve
 <img width="1123" height="595" alt="image" src="https://github.com/user-attachments/assets/51c9d5ec-d904-44f7-a506-81e33da89ecd" />
 
 To create the this other worldly feeling I set my level at night and increased the brightness of the stars. The main way I made it fell other worldly was by giving the temple a glow white emissive mitral and moved it down to a giant lake under the level. This creates a feeling similar to a liminal space.
+
+<img width="2019" height="773" alt="image" src="https://github.com/user-attachments/assets/e21ae73e-3cf2-4fe0-a5a9-dde73d90f8c0" />
+
