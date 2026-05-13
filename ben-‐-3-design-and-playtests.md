@@ -10,7 +10,7 @@ I wanted the level to feel surreal and other worldly so I cranked the scale up o
 
 <img width="1148" height="399" alt="image" src="https://github.com/user-attachments/assets/575972eb-96d3-4a60-bddb-1cdc807922f4" />
 
-The feedback that I got was that the level was too easy and too open. To address this I scaled down the map size by seventy-five percent so that the ai would have ab easier rime of aggroing.
+The feedback that I got was that the level was too easy and too open. To address this I scaled down the map size by seventy-five percent so that the ai would have ab easier rime of aggroing but kept the size of the buildings the same.
 
 <img width="606" height="288" alt="image" src="https://github.com/user-attachments/assets/ea4ef239-da85-4786-9708-839988f9ff0d" />
 
@@ -34,5 +34,5 @@ The colours for the builds were inspired by the Wat Rong Suea Ten temple how eve
 
 <img width="1123" height="595" alt="image" src="https://github.com/user-attachments/assets/51c9d5ec-d904-44f7-a506-81e33da89ecd" />
 
-
+To create the this other worldly feel I set my level at night and increased the brightness of the stars. But the main way I did this was by 
 
