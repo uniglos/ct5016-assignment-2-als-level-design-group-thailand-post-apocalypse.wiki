@@ -34,5 +34,4 @@ The colours for the builds were inspired by the Wat Rong Suea Ten temple how eve
 
 <img width="1123" height="595" alt="image" src="https://github.com/user-attachments/assets/51c9d5ec-d904-44f7-a506-81e33da89ecd" />
 
-To create the this other worldly feel I set my level at night and increased the brightness of the stars. But the main way I did this was by 
-
+To create the this other worldly feel I set my level at night and increased the brightness of the stars. But the main way I did this was by giving the temple a glow white emissive mitral.
