@@ -38,3 +38,7 @@ To create the this other worldly feeling I set my level at night and increased t
 
 <img width="2019" height="773" alt="image" src="https://github.com/user-attachments/assets/e21ae73e-3cf2-4fe0-a5a9-dde73d90f8c0" />
 
+By making the temple as large as I have it's visible from the start of level giving that landmark for the play that I talked about earlier on.
+
+<img width="1162" height="679" alt="image" src="https://github.com/user-attachments/assets/6590a421-dbaa-4d2d-8706-5a27ff5aca4d" />
+
